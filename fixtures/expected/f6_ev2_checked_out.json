@@ -1,0 +1,9 @@
+{
+  "evidence": "EV-2",
+  "status": "unheld",
+  "holder": null,
+  "as_of": "2026-11-27T12:00:00Z",
+  "known_at": null,
+  "problems": [],
+  "conflict_segments": []
+}

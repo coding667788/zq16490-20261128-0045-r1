@@ -1,0 +1,19 @@
+{
+  "evidence": "EV-1",
+  "status": "unheld",
+  "holder": null,
+  "as_of": "2026-11-27T12:00:00Z",
+  "known_at": null,
+  "problems": [
+    {
+      "type": "chain_break",
+      "events": [
+        "E02",
+        "E03"
+      ],
+      "time": "2026-11-27T10:00:00Z",
+      "detail": "handover from D02 but current holder is D01"
+    }
+  ],
+  "conflict_segments": []
+}

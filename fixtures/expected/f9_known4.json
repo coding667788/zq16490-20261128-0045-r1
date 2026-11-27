@@ -1,0 +1,26 @@
+{
+  "evidence": "EV-1",
+  "status": "unpaired",
+  "holder": "D01",
+  "as_of": "2026-11-27T12:00:00Z",
+  "known_at": 4,
+  "problems": [
+    {
+      "type": "unpaired",
+      "events": [
+        "E02"
+      ],
+      "time": "2026-11-27T10:00:00Z",
+      "detail": "declaration not countersigned (from=D01 to=D02)"
+    },
+    {
+      "type": "unpaired",
+      "events": [
+        "E04"
+      ],
+      "time": "2026-11-27T10:30:00Z",
+      "detail": "declaration not countersigned (from=D01 to=D02)"
+    }
+  ],
+  "conflict_segments": []
+}

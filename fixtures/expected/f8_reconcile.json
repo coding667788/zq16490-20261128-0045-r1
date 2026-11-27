@@ -1,0 +1,69 @@
+{
+  "disputed": [],
+  "evidences": {},
+  "unsolved": [
+    {
+      "evidence": "EV-9",
+      "reason": "no subset of the candidate events makes the remaining history unique and continuous",
+      "proof": {
+        "candidates": [
+          "E01"
+        ],
+        "all_event_ids": [
+          "E01"
+        ],
+        "subsets_checked": 2,
+        "defects": [
+          {
+            "type": "version_conflict",
+            "events": [
+              "E01"
+            ],
+            "time": "2026-11-27T09:00:00Z",
+            "detail": "event id E01 has 2 conflicting versions",
+            "records": [
+              {
+                "evidence": "EV-9",
+                "event": "E01",
+                "time": "2026-11-27T09:00:00Z",
+                "seq": 1,
+                "by": "D01",
+                "from": null,
+                "to": "D01"
+              },
+              {
+                "evidence": "EV-9",
+                "event": "E01",
+                "time": "2026-11-27T09:00:00Z",
+                "seq": 2,
+                "by": "D01",
+                "from": null,
+                "to": "D02"
+              }
+            ]
+          }
+        ],
+        "records": [
+          {
+            "evidence": "EV-9",
+            "event": "E01",
+            "time": "2026-11-27T09:00:00Z",
+            "seq": 1,
+            "by": "D01",
+            "from": null,
+            "to": "D01"
+          },
+          {
+            "evidence": "EV-9",
+            "event": "E01",
+            "time": "2026-11-27T09:00:00Z",
+            "seq": 2,
+            "by": "D01",
+            "from": null,
+            "to": "D02"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "evidence": "EV-1",
+  "status": "conflict",
+  "holder": null,
+  "as_of": "2026-11-27T11:00:00Z",
+  "known_at": null,
+  "problems": [
+    {
+      "type": "same_second",
+      "events": [
+        "E02",
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "time": "2026-11-27T10:00:00Z",
+      "detail": "same-second handovers cannot be uniquely ordered"
+    }
+  ],
+  "conflict_segments": [
+    {
+      "time": "2026-11-27T10:00:00Z",
+      "candidates": [
+        "E02",
+        "E03",
+        "E04",
+        "E05"
+      ]
+    }
+  ]
+}

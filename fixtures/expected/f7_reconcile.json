@@ -1,0 +1,25 @@
+{
+  "disputed": [
+    "E02",
+    "E03",
+    "G02"
+  ],
+  "evidences": {
+    "EV-1": {
+      "result": "resolved",
+      "disputed": [
+        "E02",
+        "E03"
+      ],
+      "final_holder": "D03"
+    },
+    "EV-2": {
+      "result": "resolved",
+      "disputed": [
+        "G02"
+      ],
+      "final_holder": "D01"
+    }
+  },
+  "unsolved": []
+}
